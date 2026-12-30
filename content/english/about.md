@@ -77,7 +77,7 @@ experience:
     - name : "Machine Learning Engineer"
       company : "Retro Rabbit - Kalido: "
       duration : "2018-2019"
-      content : "Worked on [Kalido](https://www.kalido.me/). My role was mainly to maintain and improve the Machine Learning models for the systems on AWS Cloud. This involved reading new papers, A/B testing, creating custom datasets and training models."
+      content : "Worked on [Kalido](https://www.kalido.me/). My role was mainly to maintain and improve the Machine Learning models for the systems on AWS Cloud. This involved reading new papers, A/B testing, creating custom datasets and training models. I improved matching algorithm performance by approximately 75%."
 
 
 ############################### Skill #################################
@@ -117,8 +117,12 @@ credentials:
         detail : "DP-900"
       - name : "Microsoft Certified: Azure AI Fundamentals"
         detail : "AI-900"
-  - title : "Community"
+  - title : "Awards and Community"
     items:
+      - name : "Winner, RAISE Your Hack 2025"
+        detail : "Global AI Hackathon, MTN Group, 2025"
+      - name : "3rd Place, Deep Learning Indaba Competition"
+        detail : "Automated Parking Detection, 2017"
       - name : "Technical Reviewer"
         detail : "Black in AI Workshop, NeurIPS, 2019-2024"
       - name : "Speaker, Future of Work in Data and AI"
