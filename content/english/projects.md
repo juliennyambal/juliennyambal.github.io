@@ -10,7 +10,7 @@ project_list:
     tags : ["Computer Vision", "Deep Learning", "Caffe"]
     link : "https://arxiv.org/abs/2106.07228"
     link_label : "Read the paper"
-  - name : "Enterprise Generative AI Assistant"
+  - name : "Decision Management Framework AI Assistant"
     context : "MTN Group, 2025-2026"
     problem : "Executives need quick answers from knowledge spread across enterprise documents."
     approach : "Defined the architecture and led a team of five to build a conversational assistant using retrieval-augmented generation, with vector search in pgvector and Azure OpenAI models."

@@ -14,7 +14,7 @@ achievements:
   achievement_list:
     # achievement item loop
     - name : "MTN Group"
-      content : "Defined the reference architecture and led a five-person team to launch an enterprise Generative AI assistant for MTN Group executives, built on retrieval-augmented generation (RAG), pgvector and Azure OpenAI."
+      content : "Defined the reference architecture and led a five-person team to launch the Decision Management Framework AI Assistant for MTN Group executives, built on retrieval-augmented generation (RAG), pgvector and Azure OpenAI."
     - name : "MTN Group FinTech"
       content : "Design and run a lakehouse data platform integrating six source systems and over 3 million new records daily across multiple African markets, with data quality and reconciliation controls."
     - name : "Capitec Bank"
@@ -35,7 +35,7 @@ experience:
     - name : "Solution Architect, Team Lead"
       company : "MTN Group - Strategy & Transformation: "
       duration : "2025-2026"
-      content : "Led a team of five engineers to design, build and launch an enterprise conversational AI assistant that helps MTN Group executives retrieve knowledge. I defined the solution architecture, covering the embedding pipeline, vector search with pgvector and Azure OpenAI models orchestrated with Azure Prompt flow, and translated business requirements into technical design."
+      content : "Led a team of five engineers to design, build and launch the Decision Management Framework AI Assistant, a conversational Generative AI tool that helps MTN Group executives retrieve knowledge. I defined the solution architecture, covering the embedding pipeline, vector search with pgvector and Azure OpenAI models orchestrated with Azure Prompt flow, and translated business requirements into technical design."
     - name : "AI Engineering Course Developer"
       company : "FourthRev - University of Cambridge: "
       duration : "2026-Present"
