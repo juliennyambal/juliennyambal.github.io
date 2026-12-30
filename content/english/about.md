@@ -7,36 +7,55 @@ button:
   label : "View my CV"
   link : "https://github.com/juliennyambal/CV/raw/master/Julien%20Nyambal%20CV.pdf"
 
+########################### Achievements ############################
+achievements:
+  enable : true
+  title : "Selected Achievements"
+  achievement_list:
+    # achievement item loop
+    - name : "MTN Group"
+      content : "Defined the reference architecture and led a five-person team to launch an enterprise Generative AI assistant to users, built on retrieval-augmented generation (RAG), pgvector and Azure OpenAI."
+    - name : "MTN Group FinTech"
+      content : "Design and run a lakehouse data platform integrating six source systems and over 3 million new records daily across multiple African markets, with data quality and reconciliation controls."
+    - name : "Capitec Bank"
+      content : "Architected the migration of machine learning infrastructure to the cloud, reducing operational costs by approximately 70%, with MLOps and governance controls for production models."
+    - name : "Standard Bank CIB"
+      content : "Designed and delivered an AI-powered foreign exchange recommendation solution that contributed over $300,000 in revenue within six months. Received the CIB Excellence Award (2021)."
+
 ########################### Experience ##############################
 experience:
   enable : true
   title : "Experience"
   experience_list:
     # experience item loop
-    - name : "Manager: Data Science & Data Engineering"
-      company : "MTN Group - Fintech - Mobile Money (MoMo): "
+    - name : "Manager: Data Engineering"
+      company : "MTN Group - FinTech / BankTech: "
       duration : "2023-Present"
-      content : Leading Data Science and Data Engineering initiatives that power digital lending products across Africa. Responsible for data platforms, credit risk analytics, machine learning solutions, and scalable data pipelines that enable financial inclusion for millions of Mobile Money customers.
-    - name : "Python Subject Matter Expert (SME)"
+      content : "Leading the design and delivery of the lakehouse data platform and pipelines behind digital lending products across multiple African markets, including daily credit vintage calculations in Spark SQL on Microsoft Fabric. I set the team's engineering standards for code review, testing and CI/CD, and build AI agents in Microsoft Fabric and Copilot Studio that deliver automated weekly reports."
+    - name : "Solution Architect, Team Lead"
+      company : "MTN Group - Strategy & Transformation: "
+      duration : "2025-2026"
+      content : "Led a team of five engineers to design, build and launch an enterprise conversational AI assistant for knowledge retrieval. I defined the solution architecture, covering the embedding pipeline, vector search with pgvector and Azure OpenAI models orchestrated with Azure Prompt flow, and translated business requirements into technical design."
+    - name : "AI Engineering Course Developer"
       company : "FourthRev - University of Cambridge: "
-      duration : "2025-Present"
-      content : Serving as a Python Subject Matter Expert, mentoring professionals in software development, data engineering, AI, and automation while supporting industry-aligned learning programmes and practical project delivery.
+      duration : "2026-Present"
+      content : "Developing AI engineering course material for industry-aligned learning programmes."
+    - name : "Technical Engineering Lead (Part-time)"
+      company : "Reech - Startup: "
+      duration : "2022-Present"
+      content : "Leading a five-person engineering team building cloud infrastructure and backend capabilities for real-time recommendation features."
     - name : "Lecturer: Software Engineering"
       company : "HyperionDev: "
       duration : "2024-2025"
       content : Delivered advanced instruction in data structures, algorithms and software engineering for industry professionals. I also taught software engineering using Python and JavaScript, and led courses on Machine Learning Fundamentals for bootcamp students.
-    - name : "Machine Learning Engineer"
-      company : "Capitec Bank - Business Bank - Client Experience Delivery : "
+    - name : "Senior Machine Learning Engineer & Cloud Architect"
+      company : "Capitec Bank - Business Banking: "
       duration : "2022-2023"
-      content : Built new data-driven software for Business Bank.
-    - name : "Machine Learning Engineer"
-      company : "Entelect - Standard Bank Corporate and Investment Banking - Digital Insights: "
-      duration : "2020-2022"
-      content : Led a small team of Data Engineers, Software Engineers and Data Scientists to build FX Tips, a data-driven tool that tips corporate clients to buy or sell Forex products. The project is fully in production and brought in around $300,000 in revenue, making it profitable within its first 6 months of launch. I wrote the very first lines of code for the project and orchestrated the different components and pipelines needed to predict the propensity to buy or sell a Forex product. The Python project was supported by CI/CD, cloud, TensorFlow, Git and Control-M.
-    - name : "Software Engineer"
-      company : "Entelect - Standard Bank Corporate and Investment Banking - Risk: "
-      duration : "2019-2020"
-      content : Worked in a team of 3 to automate the generation of Forex reports for internal use by Standard Bank Risk teams. The reports were previously produced with specialised licensed software that was expensive in the long term, so the aim was to build an in-house replacement. I was responsible for the main backend codebase holding all the logic, which involved structuring the backend server and writing the API endpoints for each use case. This Docker-based API project is in production and performs on par with the software originally bought for the purpose.
+      content : "Architected the migration of machine learning infrastructure to the cloud and implemented MLOps covering automated testing, deployment, experiment tracking, model management with MLflow and model monitoring. I also designed governance controls for production machine learning and developed customer segmentation to identify high-value business banking customers."
+    - name : "Senior Machine Learning Engineer (Lead Consultant)"
+      company : "Entelect - Standard Bank Corporate and Investment Banking: "
+      duration : "2019-2022"
+      content : "Led a small team of Data Engineers, Software Engineers and Data Scientists to build FX Tips, a data-driven tool that recommends Forex products for corporate clients to buy or sell. I wrote the very first lines of code for the project and built its cloud infrastructure and production machine learning components, with model monitoring and drift detection. I also applied natural language processing to incident reporting, and built the backend of an in-house, Docker-based API that automated Forex reports for the Risk teams."
 
     # # experience item loop
     # - name : "PhD Candidate"
@@ -79,12 +98,38 @@ skill:
     - name : "Technical Leadership"
     - name : "Credit Risk Analytics"
 
+############################# Education ###############################
+# listed under the skills, in this order
+credentials:
+  - title : "Education"
+    items:
+      - name : "MSc in Computer Science (Computer Vision)"
+        detail : "University of the Witwatersrand, 2017-2018"
+      - name : "BSc Honours in Computer Science with Distinction"
+        detail : "University of the Witwatersrand, 2016"
+      - name : "BSc in Computer Science and Mathematics"
+        detail : "University of Zululand, 2012-2014"
+  - title : "Certifications"
+    items:
+      - name : "Microsoft Certified: Azure Fundamentals"
+        detail : "AZ-900"
+      - name : "Microsoft Certified: Azure Data Fundamentals"
+        detail : "DP-900"
+      - name : "Microsoft Certified: Azure AI Fundamentals"
+        detail : "AI-900"
+  - title : "Community"
+    items:
+      - name : "Technical Reviewer"
+        detail : "Black in AI Workshop, NeurIPS, 2019-2024"
+      - name : "Speaker, Future of Work in Data and AI"
+        detail : "University of Limpopo, 2025"
+
 # custom style
 custom_class: "" 
 custom_attributes: "" 
 custom_css: ""
 ---
 
-I'm Julien, a Data Science & Data Engineering Manager at MTN Group Fintech, where my teams build lending products for MTN Mobile Money (MoMo) subscribers. I am also a Python Subject Matter Expert at FourthRev - University of Cambridge.
+I'm Julien, an AI & Data Architect. I currently manage data engineering at MTN Group FinTech, where my team builds the data platform behind lending products for MTN Mobile Money (MoMo) subscribers. I also develop AI engineering courses at FourthRev - University of Cambridge.
 
-Over the past several years I have worked as a Machine Learning Engineer and Software Engineer across banking and fintech, taking models from first prototype to production and building the back-end systems around them. What drives me is seeing code running in production and solving a real-world problem.
+I have more than eight years' experience taking systems from first prototype to production across banking and telecoms, spanning machine learning, data platforms and, more recently, Generative AI. What drives me is seeing code running in production and solving a real-world problem.

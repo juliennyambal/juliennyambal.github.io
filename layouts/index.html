@@ -199,6 +199,22 @@
       {{ end }}
     </div>
 
+    {{ with .Params.achievements }}
+    {{ if .enable }}
+    <div class="achievements wow fadeInUp" data-wow-duration="1.5s">
+      <h3>{{ .title }}</h3>
+      <ul class="achievement-list">
+        {{ range .achievement_list }}
+        <li>
+          <h4>{{ .name | markdownify }}</h4>
+          <p>{{ .content | markdownify }}</p>
+        </li>
+        {{ end }}
+      </ul>
+    </div>
+    {{ end }}
+    {{ end }}
+
     <div class="row experience-skill">
       {{ with .Params.experience }}
       {{ if .enable }}
@@ -220,6 +236,7 @@
       {{ end }}
       {{ end }}
 
+      {{ $credentials := .Params.credentials }}
       {{ with .Params.skill }}
       {{ if .enable }}
       <div class="col-lg-6 col-sm-6 col-11 skill wow fadeInUp" data-wow-duration="1.5s">
@@ -239,6 +256,19 @@
           {{ end }}
           {{ end }}
         </div>
+        {{ range $credentials }}
+        <div class="credentials">
+          <h3>{{ .title }}</h3>
+          <ul>
+            {{ range .items }}
+            <li>
+              <h4>{{ .name | markdownify }}</h4>
+              {{ with .detail }}<span>{{ . | markdownify }}</span>{{ end }}
+            </li>
+            {{ end }}
+          </ul>
+        </div>
+        {{ end }}
       </div>
       {{ end }}
       {{ end }}

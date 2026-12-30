@@ -57,7 +57,7 @@ logo_light = "images/logo.png"
 logo_dark = "images/logo-dark.png"
 logo_width = "150px"
 # Meta data
-description = "Julien Nyambal: Data Science & Data Engineering Manager, Machine Learning Engineer and Software Engineering lecturer."
+description = "Julien Nyambal: AI & Data Architect specialising in data platforms, MLOps and Generative AI for telecoms and banking."
 author = "Julien Nyambal"
 
 # Preloader

@@ -6,6 +6,7 @@ last_name : "Nyambal"
 bg_image : "images/backgrounds/full-nav-bg.jpg"
 # animated text loop
 occupations:
+- "AI & Data Architect"
 - "Machine Learning Engineer"
 - "Software Engineer"
 - "Data Scientist"
