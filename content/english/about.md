@@ -117,6 +117,10 @@ credentials:
         detail : "DP-900"
       - name : "Microsoft Certified: Azure AI Fundamentals"
         detail : "AI-900"
+      - name : "AWS Certified Solutions Architect - Associate"
+        detail : "Expired May 2026"
+      - name : "AWS Certified Cloud Practitioner"
+        detail : "Expired May 2026"
   - title : "Awards and Community"
     items:
       - name : "Winner, RAISE Your Hack 2025"
