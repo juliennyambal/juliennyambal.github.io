@@ -124,6 +124,12 @@ url = "about"
 weight = 2
 
 [[Languages.en.menu.main]]
+name = "Projects"
+pre = "#"
+url = "projects"
+weight = 2
+
+[[Languages.en.menu.main]]
 name = "Service"
 pre = "#"
 url = "service"

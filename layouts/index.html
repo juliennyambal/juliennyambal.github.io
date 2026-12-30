@@ -278,6 +278,35 @@
 {{ end }}
 <!-- End About Me -->
 
+<!-- Start Projects -->
+{{ with .GetPage "projects" }}
+<style>{{.Params.custom_css | safeCSS}}</style>
+<section class="projects {{.Params.custom_class}}" {{.Params.custom_attributes | safeHTMLAttr}} id="projects">
+  <div class="container">
+    <div class="wow fadeInUp" data-wow-duration="1.5s">
+      <div class="services-heading">
+        <div class="bar"></div>
+        <h1>{{ .Title | markdownify }}</h1>
+      </div>
+      <ul class="project-list">
+        {{ range .Params.project_list }}
+        <li>
+          <h3>{{ .name | markdownify }}</h3>
+          {{ with .context }}<p class="project-context">{{ . | markdownify }}</p>{{ end }}
+          {{ with .problem }}<p><strong>Problem:</strong> {{ . | markdownify }}</p>{{ end }}
+          {{ with .approach }}<p><strong>Approach:</strong> {{ . | markdownify }}</p>{{ end }}
+          {{ with .result }}<p><strong>Result:</strong> {{ . | markdownify }}</p>{{ end }}
+          {{ with .tags }}<p class="project-tags">{{ delimit . " / " }}</p>{{ end }}
+          {{ if .link }}<a class="project-link" href="{{ .link }}" target="_blank" rel="noopener">{{ .link_label | default "Find out more" }}</a>{{ end }}
+        </li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+</section>
+{{ end }}
+<!-- End Projects -->
+
 <!-- Start Services -->
 {{ with .GetPage "service" }}
 <style>{{.Params.custom_css | safeCSS}}</style>
