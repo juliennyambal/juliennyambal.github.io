@@ -121,6 +121,10 @@ credentials:
         detail : "Expired May 2026"
       - name : "AWS Certified Cloud Practitioner"
         detail : "Expired May 2026"
+  - title : "Publications"
+    items:
+      - name : "[Automated Parking Space Detection Using Convolutional Neural Networks](https://arxiv.org/abs/2106.07228)"
+        detail : "J. Nyambal and R. Klein, PRASA-RobMech, IEEE, 2017"
   - title : "Awards and Community"
     items:
       - name : "Winner, RAISE Your Hack 2025"
